@@ -1,0 +1,4 @@
+--find-links https://data.dgl.ai/wheels/torch-2.4/cu121/repo.html
+torch==2.4.0
+dgl==2.4.0+cu121
+numpy==2.0.1

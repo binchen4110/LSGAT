@@ -1,0 +1,20 @@
+{
+  "dataset": "ICEWS05-15",
+  "dim": 200,
+  "long_window": 500,
+  "short_window": 15,
+  "long_layers": 2,
+  "short_layers": 2,
+  "block_size": 2,
+  "alpha": 0.3,
+  "lr": 0.001,
+  "dropout": 0.2,
+  "channels": 50,
+  "kernel_size": 3,
+  "epochs": 40,
+  "patience": 5,
+  "seed": 2023,
+  "evolve_relations": true,
+  "deduplicate_long": true,
+  "static_init": true
+}
