@@ -5,7 +5,7 @@ Implementation of **LSGAT** for *Interpreting Temporal Knowledge Graph Reasoning
 ## Code Structure
 
 ```text
-LSGAT_released
+LSGAT
 ├── configs
 ├── data
 │   ├── ICEWS18
