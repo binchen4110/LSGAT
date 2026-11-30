@@ -58,5 +58,5 @@ python scripts/explain.py --checkpoint runs/ICEWS18/best.pt --data-root data --d
 **ICEWS05-15**
 
 ```bash
-python scripts/explain.py --checkpoint runs/ICEWS05-15/best.pt --data-root data --device cuda:1 --output runs/explanations/ICEWS05-15
+python scripts/explain.py --checkpoint runs/ICEWS05-15/best.pt --data-root data --device cuda:0 --output runs/explanations/ICEWS05-15
 ```
