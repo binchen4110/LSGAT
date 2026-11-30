@@ -28,8 +28,6 @@ LSGAT
 
 ## Dependency
 
-The validated environment uses Python 3.10, PyTorch 2.4.0, DGL 2.4.0+cu121, NumPy 2.0.1, and CUDA 12.1.
-
 ```bash
 pip install -r requirements.txt
 ```
