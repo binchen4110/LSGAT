@@ -44,7 +44,7 @@ nohup python -u main.py -d ICEWS18 --device cuda:0 --output runs/ICEWS18 > icews
 **ICEWS05-15**
 
 ```bash
-nohup python -u main.py -d ICEWS05-15 --device cuda:1 --output runs/ICEWS05-15 > icews05-15.log 2>&1 &
+nohup python -u main.py -d ICEWS05-15 --device cuda:0 --output runs/ICEWS05-15 > icews05-15.log 2>&1 &
 ```
 
 ## Explain
